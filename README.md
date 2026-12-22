@@ -62,3 +62,4 @@ Set the output trim to match bypassed level from day one. It is the habit that k
 Waves and SSL are trademarks of their respective owners. Waves SSL G EQ is a plugin developed and sold by Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:b713277dd3 -->
+
